@@ -11,9 +11,15 @@
 [![APK İndir](https://img.shields.io/badge/Android-Demo_APK_İndir-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/leyliferKesici/kampusunNabzi/releases/download/v1.0.0-demo/KampusunNabzi.apk)
 
 > [!NOTE]
-> Bu sürüm tanıtım ve test amacıyla hazırlanmıştır.
+> **Demo Sürümü Hakkında**
+>
+> Bu sürüm, tanıtım ve test amacıyla hazırlanmıştır.
 > Uygulama örnek verilerle çalışır ve yapılan değişiklikler
 > diğer kullanıcılara yansımaz.
+>
+> Uygulama, cihazın sistem temasına göre otomatik olarak
+> açık veya koyu moda geçer. Mevcut sürümde uygulama
+> içerisinden manuel tema seçimi yapılamamaktadır.
 ---
 
 ## İçindekiler
@@ -403,6 +409,7 @@ Otomatik testler sahte bir sunucuyla çalışır. Bunlara ek olarak `backend` da
 - [x] İhtiyaçların, kulüplerin, etkinliklerin, yönetici işlemlerinin ve bildirimlerin backend'e bağlanması
 - [x] Kurumsal bordo tasarım ve uygulama ikonu
 - [x] Android (75) ve backend (179) otomatik testleri, çok kullanıcılı (35/35) ve Bildir (32/32) uçtan uca testleri
+- [x] Cihazın sistem temasıyla uyumlu açık ve koyu mod desteği.
 
 **Sırada**
 - [ ] Backend'in internette (HTTPS) yayınlanması ve yayın sürümü APK.
@@ -411,6 +418,11 @@ Otomatik testler sahte bir sunucuyla çalışır. Bunlara ek olarak `backend` da
 - [ ] Kampüs haritası ve kampüs içi yol tarifi.
 - [ ] Pomodoro ve birlikte çalışan öğrenci sayısı (anonim, toplu).
 - [ ] Kontenjanlı etkinlikler için **anonim bilet kodu**. "Katılacağım" butonu bugün bir kayıt değil, ilgi göstergesi: kulüp kaç kişinin geleceğini bilir, kimin geleceğini bilmez. İsim listesi gereken etkinliklerde öğrenci şimdilik kulübün kendi kanalından kayıt oluyor. Planımız, katılan öğrenciye `#K4PQ2M` gibi bir kod gösterip kapıda bu kodu kontrol etmek: kontenjan ve yoklama yapılabilir, isim gerekmez.
+- [ ] Uygulama içerisinden açık, koyu veya sistem teması seçebilme.
+- [ ] Yönetici onayı almayan ihtiyaç, kulüp ve etkinlik
+      paylaşımlarının diğer kullanıcılardan gizlenmesi.
+- [ ] Paylaşım sahibinin içeriklerinin onay durumunu
+      takip edebilmesi (Onay Bekliyor, Onaylandı, Reddedildi).
 
 Her maddenin nedeni ve gerektirdikleri [Android README'nin yol haritası](https://github.com/leyliferKesici/kampusNabzi/blob/frontend/README.md#yol-haritası) bölümünde yazılıdır.
 
