@@ -4,7 +4,7 @@
 
 > Yarışma teması: **Topluluk • Toplum • Toplanmak**
 >
-> 📱 Platform: Android · 🔒 Hesap yok, kişisel veri yok · 🚧 Proje geliştirme aşamasındadır
+> 📱 Android · 🔒 Gizlilik odaklı · 👤 Üyelik gerektirmez · 🚧 Geliştirme aşamasında
 
 ## 📱 Uygulamayı Deneyin
 
