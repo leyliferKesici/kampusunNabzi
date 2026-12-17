@@ -6,6 +6,14 @@
 >
 > 📱 Platform: Android · 🔒 Hesap yok, kişisel veri yok · 🚧 Proje geliştirme aşamasındadır
 
+## 📱 Uygulamayı Deneyin
+
+[![APK İndir](https://img.shields.io/badge/Android-Demo_APK_İndir-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/leyliferKesici/kampusunNabzi/releases/download/v1.0.0-demo/KampusunNabzi.apk)
+
+> [!NOTE]
+> Bu sürüm tanıtım ve test amacıyla hazırlanmıştır.
+> Uygulama örnek verilerle çalışır ve yapılan değişiklikler
+> diğer kullanıcılara yansımaz.
 ---
 
 ## İçindekiler
